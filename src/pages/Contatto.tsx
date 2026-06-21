@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router';
 import { motion } from 'framer-motion';
-import { MapPin, Phone, MessageCircle, Clock, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, MessageCircle, ArrowRight } from 'lucide-react';
 
 /* ── animation helpers ── */
 const entranceEase = [0.16, 1, 0.3, 1] as [number, number, number, number];

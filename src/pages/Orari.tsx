@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { motion } from 'framer-motion';
-import { Clock, Phone, MessageCircle } from 'lucide-react';
+import { Clock } from 'lucide-react';
 
 /* ── animation helpers ── */
 const entranceEase = [0.16, 1, 0.3, 1] as [number, number, number, number];
