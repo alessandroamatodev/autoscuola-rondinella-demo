@@ -43,7 +43,7 @@ const contactInfo = [
   {
     icon: MapPin,
     iconBg: '#eef2ff',
-    iconColor: '#1a56db',
+    iconColor: '#dc2626',
     title: 'Indirizzo',
     lines: ['Viale Matteotti, 476', '20099 Sesto S. Giovanni MI'],
     href: undefined,
@@ -51,7 +51,7 @@ const contactInfo = [
   {
     icon: Phone,
     iconBg: '#eef2ff',
-    iconColor: '#1a56db',
+    iconColor: '#dc2626',
     title: 'Telefono',
     lines: ['02-2484025'],
     href: 'tel:022484025',
